@@ -1,12 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zavis.chat/campus-talk-site/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/guide.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/international.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/safety.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/faq.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/privacy.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/terms.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/delete-account.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://zavis.chat/campus-talk-site/open-web.html</loc><lastmod>2026-11-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/guide.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/guide.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/guide.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/guide.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/international.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/international.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/international.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/international.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/safety.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/safety.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/safety.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/safety.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/faq.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/faq.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/faq.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/faq.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/privacy.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/privacy.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/terms.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/terms.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/terms.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/delete-account.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/delete-account.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/delete-account.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://zavis.chat/campus-talk-site/open-web.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://zavis.chat/campus-talk-site/open-web.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zavis.chat/campus-talk-site/open-web.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zavis.chat/campus-talk-site/open-web.html"/>
+  </url>
 </urlset>

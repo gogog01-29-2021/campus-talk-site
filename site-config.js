@@ -18,8 +18,8 @@ window.CAMPUS_TALK_CONFIG = {
   DISCORD_INVITE_URL: "https://discord.gg/F5wZcqBd22",
   SITE_CANONICAL_ORIGIN: "https://zavis.chat",
   SITE_BASE_PATH: "/campus-talk-site/",
-  /* TODO(user): put a public contact email here, then remove this comment.
-     Leave empty to show the on-page placeholder instead. */
+  /* Optional public contact email. Leave empty to keep the KakaoTalk/GitHub
+     contact line. Do not invent an address. */
   CONTACT_EMAIL: "",
   CONTACT_GITHUB: "https://github.com/gogog01-29-2021",
 };
