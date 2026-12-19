@@ -136,6 +136,12 @@ a:focus-visible, button:focus-visible {
   background: var(--yellow); color: var(--yellow-ink);
   border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: middle;
 }
+.badge-soon { background: #eceef2; color: var(--muted); }
+.brief-compare { display: grid; gap: 12px; margin: 0 0 8px; }
+.brief-card h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.brief-card ul { margin: 0; padding-left: 1.15em; color: var(--muted); }
+.brief-card li + li { margin-top: 8px; }
+#briefing .shot { margin-top: 16px; }
 .split { display: grid; gap: 16px; }
 .trust { display: grid; gap: 12px; }
 .trust li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
@@ -164,11 +170,17 @@ a:focus-visible, button:focus-visible {
   /* Keep the header from overflowing: the Kakao CTA stays in the menu and hero. */
   .bar-end > .btn-primary { display: none; }
 }
+@media (min-width: 520px) {
+  .brief-compare { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 519px) {
+  .brief-card { padding: 16px; }
+}
 @media (min-width: 800px) {
   .nav { display: flex; }
   .menu-btn { display: none; }
   .nav-drawer { display: none !important; }
-  .grid-2, .split, .soon-list { grid-template-columns: 1fr 1fr; }
+  .grid-2, .split, .soon-list, .brief-compare { grid-template-columns: 1fr 1fr; }
   .grid-3, .shots, .steps, .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .shots.shots-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { max-width: var(--narrow); }

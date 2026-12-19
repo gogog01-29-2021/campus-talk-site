@@ -195,7 +195,7 @@
       <article><h3 data-i18n="f2T">캘린더 · 학사일정</h3><p data-i18n="f2B">일·주·월로 보고, 끌어 옮기거나 길이를 바꿀 수 있어요. AI에게 부탁하면 미리보기를 확인한 뒤에 저장돼요. 구글·애플 캘린더는 구독 주소로 볼 수 있어요.</p></article>
       <article><h3 data-i18n="f3T">학교 공지 · 소식</h3><p data-i18n="f3B">여러분이 공유한 e-class 공지와 캠퍼스 소식을 한 화면에서 모아 봐요. 서버가 대신 e-class에 로그인하지는 않아요.</p></article>
       <article><h3 data-i18n="f4T">공모전</h3><p data-i18n="f4B">내 조건에 맞는 공고를 골라 보여 주고, 일정에 담을 수 있어요.</p></article>
-      <article><h3 data-i18n="f5T">오늘 한눈에 · 브리핑</h3><p data-i18n="f5B">오늘 수업과 마감을 웹과 채팅에서 직접 모아 볼 수 있어요.</p></article>
+      <article><h3 data-i18n="f5T">오늘 한눈에 · 브리핑</h3><p data-i18n="f5B">디스코드 DM으로 매일 아침 브리핑이 무료로 오고, 웹과 채팅에서도 언제든 볼 수 있어요. 카카오톡에서는 먼저 물어보면 답해요.</p></article>
       <article><h3 data-i18n="f6T">커넥트 · 할 일</h3><p data-i18n="f6B">스터디 상대를 찾고, 오늘 해야 할 일을 확인할 수 있어요. 연락처는 서로 승인한 뒤에만 보여요.</p></article>
     </div>
     <div class="soon">
@@ -213,7 +213,7 @@
     <div class="split">
       <article class="card">
         <h3 data-i18n="getKoT">한국 학생</h3>
-        <p data-i18n="getKoB">카카오톡 채널 캠퍼스톡에서 바로 대화를 시작할 수 있어요. 디스코드와 웹 앱도 열려 있어요.</p>
+        <p data-i18n="getKoB">카카오톡 채널 캠퍼스톡에서 바로 대화를 시작할 수 있어요. 카카오톡에서는 학생이 먼저 메시지를 보내면 봇이 답해요. 디스코드와 웹 앱도 열려 있어요.</p>
         <div class="actions">
           <a href="https://pf.kakao.com/_AsxivX/chat" class="btn btn-primary" data-kakao data-i18n="ctaKakao" target="_blank" rel="noopener">카카오톡에서 열기</a>
           <a href="https://discord.gg/F5wZcqBd22" class="btn btn-ghost" data-discord data-i18n="ctaDiscord" target="_blank" rel="noopener">디스코드 서버 참여</a>
@@ -233,9 +233,29 @@
     </div>
   </section>
 
-  <section class="section wrap">
-    <h2 data-i18n="premiumTitle">프리미엄 아침 브리핑</h2>
-    <p class="lede" data-i18n="premiumBody">봇이 먼저 보내 주는 아침 브리핑을 준비하고 있어요. 아래는 데모 계정으로 만든 예시예요. 지금은 결제 창이 없고, 웹과 채팅에서 오늘 수업과 마감을 직접 볼 수 있어요.</p>
+  <section class="section wrap" id="briefing">
+    <h2 data-i18n="premiumTitle">아침 브리핑</h2>
+    <p class="lede" data-i18n="premiumBody">수업·마감·공지를 모은 아침 브리핑은 지금 무료로 받을 수 있어요. 카카오톡에서 봇이 먼저 보내는 선알림은 준비 중이며, 유료 구독으로 열릴 예정이에요.</p>
+    <div class="brief-compare">
+      <article class="card brief-card">
+        <h3><span data-i18n="briefFreeT">지금 무료</span> <span class="badge" data-i18n="briefFreeBadge">무료</span></h3>
+        <ul>
+          <li data-i18n="briefFree1">디스코드 DM으로 매일 아침 브리핑이 자동으로 와요.</li>
+          <li data-i18n="briefFree2">웹 앱과 채팅에서 언제든 볼 수 있어요.</li>
+          <li data-i18n="briefFree3">카카오톡에서는 학생이 먼저 메시지를 보내면 봇이 답해요. 예를 들어 오늘 / 이번 주 빠른 답장을 누르면 돼요. 이것도 무료예요.</li>
+          <li data-i18n="briefFree4">텔레그램은 곧 출시예요.</li>
+        </ul>
+      </article>
+      <article class="card brief-card brief-card-soon">
+        <h3><span data-i18n="briefPaidT">곧 출시 · 유료</span> <span class="badge badge-soon" data-i18n="briefPaidBadge">준비 중</span></h3>
+        <ul>
+          <li data-i18n="briefPaid1">카카오톡 선알림: 봇이 먼저 아침 브리핑과 마감 알림을 보내 줘요.</li>
+          <li data-i18n="briefPaid2">카카오가 메시지마다 요금을 받기 때문에 유료 구독으로 준비하고 있어요.</li>
+          <li data-i18n="briefPaid3">요금은 출시할 때 안내할게요. 지금은 결제 창이 없고, 살 수 있는 것도 없어요.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="demo-note" data-i18n="briefNote">아래는 데모 계정으로 만든 아침 브리핑 예시예요.</p>
     <figure class="shot" style="max-width:420px">
       <img src="assets/briefing.webp" width="780" height="1100" data-i18n-alt="capBrief" alt="아침 브리핑 예시 (데모 계정)">
       <figcaption data-i18n="capBrief">아침 브리핑 예시 (데모 계정)</figcaption>
@@ -247,7 +267,7 @@
     <ul class="trust">
       <li data-i18n="t1">서울과학기술대학교 학생을 위한 서비스이며, 대학 공식 앱은 아니에요.</li>
       <li data-i18n="t2">웹 로그인은 학교 메일(@seoultech.ac.kr)로만 할 수 있어요.</li>
-      <li data-i18n="t3">지금은 무료이며, 결제 기능은 연결되어 있지 않아요.</li>
+      <li data-i18n="t3">지금 쓸 수 있는 기능은 모두 무료이며, 결제 기능은 연결되어 있지 않아요. 유료로 준비 중인 카카오톡 선알림은 아직 열리지 않았어요.</li>
       <li data-i18n="t4">다른 대학 커뮤니티 앱을 크롤링하지 않아요.</li>
     </ul>
   </section>
