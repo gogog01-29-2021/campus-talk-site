@@ -4,9 +4,16 @@
     ko: {
       navHome: "홈", navGuide: "처음 쓰는 법", navIntl: "International", navSafety: "데이터와 안전", navFaq: "FAQ",
       menu: "메뉴", ctaKakao: "카카오톡에서 열기", ctaApp: "웹 앱 / 데모 열기", ctaDiscord: "디스코드 서버 참여",
+      ctaDiscordShort: "디스코드", ctaAppShort: "웹 앱",
       telegramSoon: "텔레그램 · 곧 출시",
-      eyebrow: "서울과학기술대학교",
-      pitch: "시간표부터 학사 일정, 공지와 공모전까지 챗봇과 웹에서 바로 보는 캠퍼스 도우미예요.",
+      eyebrow: "서울과학기술대학교 학생용 · 학교 공식 앱 아님",
+      heroTitle: "캠퍼스톡 — 서울과기대 과제·시간표 도우미",
+      pitch: "e-class 과제 마감, 서울과기대 학사일정, 시간표, 학칙을 카카오톡 챗봇에서 바로 확인하세요. 디스코드와 웹에서도 쓸 수 있어요.",
+      heroSearch: "카카오톡 검색: campustalk · 채널 이름 캠퍼스톡",
+      heroAlso: "다른 방법",
+      heroTrustFree: "지금 쓸 수 있는 기능은 무료",
+      heroTrustMail: "웹은 학교 메일로 로그인",
+      heroTrustUnofficial: "대학 공식 앱이 아님",
       heroSecondary: "채널 보기",
       demoTitle: "실제 화면",
       demoLead: "데모 계정으로 만든 예시입니다. 시간표는 확인한 뒤에만 저장됩니다.",
@@ -19,7 +26,7 @@
       kakaoDemoNote: "PC로 녹화한 화면이라 이모지가 작은 네모로 보일 수 있어요. 휴대폰 카카오톡에서는 정상으로 보여요.",
       capKakaoWeek: "「이번 주」라고 보내면 학사일정을 보여 줘요",
       capKakaoAsgn: "「과제」라고 보내면 마감을 확인해요",
-      capKakaoMarket: "「장터」라고 보내면 중고장터 안내를 보여 줘요",
+      capKakaoMarket: "「장터」라고 보내면 서울과기대 중고장터 안내를 보여 줘요",
       capKakaoDate: "「데이트」라고 보내면 봇 데이트 시작 방법을 안내해요",
       howTitle: "이렇게 쓰면 돼요",
       how1T: "1. 시간표 사진을 올려 확인해요",
@@ -27,9 +34,10 @@
       how2T: "2. 달력에서 한눈에 봐요",
       how2B: "일·주·월로 보고, 말로 일정을 부탁하면 미리보기를 확인한 뒤에 저장돼요.",
       how3T: "3. 오늘 할 일을 모아서 봐요",
-      how3B: "수업, 마감, 학교 공지, 공모전을 한 화면에서 확인해요.",
+      how3B: "수업, 과제 마감, 학교 공지, 공모전을 한 화면에서 확인해요.",
       featTitle: "할 수 있는 일",
-      f1T: "시간표", f1B: "주간 시간표 사진을 올리면 수업 시간과 강의실을 읽어요. 확인한 뒤에만 저장돼요. 테스트 사진 5장에서는 칸 정보 52/60개(약 87%)를 맞게 읽었습니다. 항상 그 비율이 나온다고 보장하지는 않아요.",
+      featLead: "서울과기대 시간표, 학사일정, 과제 마감 알림, 학칙 검색, 중고장터를 한곳에서 볼 수 있어요.",
+      f1T: "시간표", f1B: "주간 시간표 사진을 올리면 수업 시간과 강의실을 읽어요. 확인한 뒤에만 저장돼요.",
       f2T: "캘린더 · 학사일정", f2B: "일·주·월로 보고, 끌어 옮기거나 길이를 바꿀 수 있어요. AI에게 부탁하면 미리보기를 확인한 뒤에 저장돼요. 구글·애플 캘린더는 구독 주소로 볼 수 있어요.",
       f3T: "학교 공지 · 소식", f3B: "여러분이 공유한 e-class 공지와 캠퍼스 소식을 한 화면에서 모아 봐요. 서버가 대신 e-class에 로그인하지는 않아요.",
       f4T: "공모전", f4B: "내 조건에 맞는 공고를 골라 보여 주고, 일정에 담을 수 있어요.",
@@ -41,7 +49,7 @@
       soonDateT: "봇 데이트", soonDateB: "학교 메일 인증, 만 19세 이상 자기 확인, 참여 동의가 필요해요. 사진은 받지 않아요. 연락 방법은 서로 승인한 뒤에만 열려요. 신고·차단·삭제를 할 수 있어요. 초기 베타입니다.",
       getTitle: "지금 쓰기",
       getKoT: "한국 학생",
-      getKoB: "카카오톡 채널 캠퍼스톡에서 바로 대화를 시작할 수 있어요. 카카오톡에서는 학생이 먼저 메시지를 보내면 봇이 답해요. 디스코드와 웹 앱도 열려 있어요.",
+      getKoB: "카카오톡에서 campustalk을 검색하거나 채널 캠퍼스톡을 열면 바로 대화를 시작할 수 있어요. 카카오톡에서는 학생이 먼저 메시지를 보내면 봇이 답해요. 디스코드와 웹 앱도 열려 있어요.",
       getIntlT: "외국인·교환학생",
       getIntlB: "텔레그램은 곧 출시예요. 지금은 디스코드와 웹 앱에서 학교 메일(@seoultech.ac.kr)로 시작할 수 있어요.",
       moreIntl: "English guide for exchange students",
@@ -51,11 +59,13 @@
       t3: "지금 쓸 수 있는 기능은 모두 무료이며, 결제 기능은 연결되어 있지 않아요. 유료로 준비 중인 카카오톡 선알림은 아직 열리지 않았어요.",
       t4: "다른 대학 커뮤니티 앱을 크롤링하지 않아요.",
       closeT: "카카오톡에서 캠퍼스톡을 열어 보세요",
-      closeB: "오늘 수업과 마감을 채팅이나 웹에서 바로 확인할 수 있어요.",
+      closeB: "카카오톡 검색: campustalk. 오늘 수업과 과제 마감을 채팅에서 바로 확인할 수 있어요.",
       footerNote: "서울과학기술대학교 학생을 위한 서비스이며, 대학 공식 앱은 아니에요.",
+      footerContact: "문의는 카카오톡 채널 캠퍼스톡(@campustalk) 또는 GitHub로 남겨 주세요.",
+      moreFaq: "자주 묻는 질문 보기",
+      moreGuide: "처음 쓰는 법",
       footPrivacy: "개인정보처리방침", footTerms: "이용약관", footDelete: "계정 삭제",
       contactLabel: "연락처",
-      contactTodo: "운영자 공개 이메일을 여기에 적어 주세요",
       guideTitle: "처음 쓰는 법",
       guideLead: "데모 화면을 본 다음, 학교 메일로 로그인하고, 자주 쓰는 채널을 연결하면 됩니다.",
       safetyTitle: "데이터와 안전",
@@ -111,9 +121,16 @@
     en: {
       navHome: "Home", navGuide: "How to start", navIntl: "International", navSafety: "Data & safety", navFaq: "FAQ",
       menu: "Menu", ctaKakao: "Open in KakaoTalk", ctaApp: "Open the web app / demo", ctaDiscord: "Join the Discord server",
+      ctaDiscordShort: "Discord", ctaAppShort: "Web app",
       telegramSoon: "Telegram · Coming soon",
-      eyebrow: "Seoul National University of Science and Technology",
-      pitch: "A campus assistant for SeoulTech students. Check your timetable, academic calendar, notices, and contests in chat or on the web.",
+      eyebrow: "For SeoulTech students · Not an official university app",
+      heroTitle: "Campus Talk — SeoulTech assignments and timetable",
+      pitch: "Check e-class assignment deadlines, the SeoulTech academic calendar, your timetable, and school rules in the KakaoTalk chatbot. Discord and the web app are also available.",
+      heroSearch: "KakaoTalk search: campustalk · Channel name Campus Talk",
+      heroAlso: "Other ways",
+      heroTrustFree: "Current features are free",
+      heroTrustMail: "Web sign-in uses school email",
+      heroTrustUnofficial: "Not an official university app",
       heroSecondary: "See channels",
       demoTitle: "Real screens",
       demoLead: "These samples were made with the demo account. A timetable is saved only after you confirm it.",
@@ -134,9 +151,10 @@
       how2T: "2. See everything on the calendar",
       how2B: "Switch between day, week, and month. If you ask the AI to add an event, you get a preview before it is saved.",
       how3T: "3. Review today in one place",
-      how3B: "Classes, deadlines, school notices, and contests appear on one screen.",
+      how3B: "Classes, assignment deadlines, school notices, and contests appear on one screen.",
       featTitle: "What you can do",
-      f1T: "Timetable", f1B: "Upload a weekly timetable photo. We read class times and rooms, and save them only after you confirm. On five test photos we correctly read 52 of 60 cells (about 87%). That is not a guarantee for every photo.",
+      featLead: "See your SeoulTech timetable, academic calendar, assignment deadlines, school rules, and campus marketplace in one place.",
+      f1T: "Timetable", f1B: "Upload a weekly timetable photo. We read class times and rooms, and save them only after you confirm.",
       f2T: "Calendar & academic dates", f2B: "Use day, week, and month views, then drag to move or resize events. Ask the AI and confirm a preview before saving. You can also subscribe from Google or Apple Calendar with an ICS link.",
       f3T: "School notices", f3B: "See e-class notices you share and campus updates on one screen. Our server does not log in to e-class on your behalf.",
       f4T: "Contests", f4B: "We highlight postings that fit your profile, and you can add their dates to your calendar.",
@@ -148,7 +166,7 @@
       soonDateT: "Bot date", soonDateB: "You need a verified school email, a 19+ self-attestation, and consent. We do not collect photos. Contact is shared only after both people say yes. You can report, block, or delete your data. This is an early beta.",
       getTitle: "Get Campus Talk",
       getKoT: "For Korean students",
-      getKoB: "You can start a chat now on the Campus Talk KakaoTalk channel. On KakaoTalk, the bot answers when you message first. Discord and the web app are also open.",
+      getKoB: "Search campustalk in KakaoTalk, or open the Campus Talk channel, to start a chat. On KakaoTalk, the bot answers when you message first. Discord and the web app are also open.",
       getIntlT: "For international and exchange students",
       getIntlB: "Telegram is coming soon. You can start today on Discord or in the web app with your school email (@seoultech.ac.kr).",
       moreIntl: "English guide for exchange students",
@@ -158,11 +176,13 @@
       t3: "All current features are free, and payments are not connected. The paid KakaoTalk alert option is not open yet.",
       t4: "We do not crawl other campus community apps.",
       closeT: "Open Campus Talk in KakaoTalk",
-      closeB: "Check today’s classes and deadlines in chat or on the web.",
+      closeB: "KakaoTalk search: campustalk. Check today’s classes and assignment deadlines in chat.",
       footerNote: "A service for SeoulTech students. This is not an official university app.",
+      footerContact: "Questions can go to the Campus Talk KakaoTalk channel (@campustalk) or GitHub.",
+      moreFaq: "Read the FAQ",
+      moreGuide: "How to start",
       footPrivacy: "Privacy policy", footTerms: "Terms of use", footDelete: "Delete your account",
       contactLabel: "Contact",
-      contactTodo: "Add a public operator email here",
       guideTitle: "How to start",
       guideLead: "Look at the demo, sign in with your school email, then connect the channel you use most.",
       safetyTitle: "Data and safety",
@@ -217,6 +237,109 @@
     },
   };
 
+  const PAGE_META = {
+    home: {
+      ko: {
+        title: "캠퍼스톡 | 서울과기대 과제 마감 알림·학사일정·학칙 검색",
+        description: "서울과학기술대학교 학생을 위한 무료 도우미. e-class 과제 마감, 학사일정, 시간표, 학칙을 카카오톡·디스코드·웹에서 확인하세요. 학교 공식 앱이 아닙니다.",
+      },
+      en: {
+        title: "Campus Talk | SeoulTech assignment reminders, academic calendar, chatbot",
+        description: "Free assistant for SeoulTech students. Check assignment deadlines, the academic calendar, timetable, and school rules in KakaoTalk, Discord, or on the web. Not an official university app.",
+      },
+    },
+    guide: {
+      ko: {
+        title: "캠퍼스톡 처음 쓰는 법 | 서울과기대 카카오톡 챗봇",
+        description: "서울과기대 캠퍼스톡을 처음 쓰는 법. 데모를 보고, 학교 메일로 로그인한 뒤 카카오톡이나 디스코드를 연결하세요. 학교 공식 앱이 아닙니다.",
+      },
+      en: {
+        title: "How to start Campus Talk | SeoulTech KakaoTalk chatbot",
+        description: "How to start Campus Talk at SeoulTech. Browse the demo, sign in with your school email, then connect KakaoTalk or Discord. Not an official university app.",
+      },
+    },
+    intl: {
+      ko: {
+        title: "교환학생·외국인 학생용 캠퍼스톡 | 서울과기대",
+        description: "서울과기대 교환학생·외국인 학생을 위한 캠퍼스톡. 지금은 디스코드와 웹 앱에서 학교 메일로 시작할 수 있어요. 텔레그램은 곧 출시예요.",
+      },
+      en: {
+        title: "Campus Talk for international & exchange students | SeoulTech",
+        description: "Campus Talk for SeoulTech international and exchange students. Start on Discord or the web app with your school email. Telegram is coming soon. Not an official university app.",
+      },
+    },
+    safety: {
+      ko: {
+        title: "캠퍼스톡 데이터와 안전 | 서울과기대",
+        description: "캠퍼스톡이 어떤 정보를 쓰는지, 어디에 보관하는지, 어떻게 지울 수 있는지 안내합니다. 학교 공식 앱이 아닙니다.",
+      },
+      en: {
+        title: "Campus Talk data and safety | SeoulTech",
+        description: "What Campus Talk uses, where it is stored, and how you can delete it. Not an official university app.",
+      },
+    },
+    faq: {
+      ko: {
+        title: "캠퍼스톡 FAQ | 서울과기대 과제 알림·카카오톡 채널",
+        description: "캠퍼스톡 이용요금, 대상, 데이터 출처, 카카오톡 채널, 과제 마감, 아침 브리핑에 대한 자주 묻는 질문. 학교 공식 앱이 아닙니다.",
+      },
+      en: {
+        title: "Campus Talk FAQ | SeoulTech assignment alerts and KakaoTalk",
+        description: "Campus Talk FAQ: price, who it is for, data sources, the KakaoTalk channel, assignment deadlines, and the morning briefing. Not an official university app.",
+      },
+    },
+    privacy: {
+      ko: {
+        title: "캠퍼스톡 개인정보처리방침 | 서울과기대",
+        description: "캠퍼스톡 개인정보처리방침 초안. 처리하는 정보, 보관, 삭제 방법을 안내합니다.",
+      },
+      en: {
+        title: "Campus Talk privacy policy | SeoulTech",
+        description: "Draft privacy policy for Campus Talk: what we process, where it is stored, and how to delete it.",
+      },
+    },
+    terms: {
+      ko: {
+        title: "캠퍼스톡 이용약관 | 서울과기대",
+        description: "캠퍼스톡 이용약관. 비공식 서비스, 학교 메일 이용, 무료 제공, 데이터 출처와 이용자 책임을 안내합니다.",
+      },
+      en: {
+        title: "Campus Talk terms of use | SeoulTech",
+        description: "Campus Talk terms of use: unofficial service, school-email access, free features, data sources, and your responsibilities.",
+      },
+    },
+    delete: {
+      ko: {
+        title: "캠퍼스톡 계정 삭제 | 서울과기대",
+        description: "캠퍼스톡에 저장된 정보를 채팅에서 지우거나 계정 전체 삭제를 요청하는 방법.",
+      },
+      en: {
+        title: "Delete your Campus Talk account | SeoulTech",
+        description: "How to delete Campus Talk data from chat or request full account deletion.",
+      },
+    },
+    openWeb: {
+      ko: {
+        title: "캠퍼스톡 웹으로 열기 | 서울과기대",
+        description: "캠퍼스톡 웹 앱을 여는 방법. 처음 한 번 ‘Visit Site’ 안내가 나오면 버튼을 누르면 됩니다.",
+      },
+      en: {
+        title: "Open Campus Talk on the web | SeoulTech",
+        description: "How to open the Campus Talk web app. If a one-time Visit Site notice appears, click it to continue.",
+      },
+    },
+    notFound: {
+      ko: {
+        title: "페이지를 찾을 수 없어요 | 캠퍼스톡",
+        description: "캠퍼스톡 소개 사이트에서 페이지를 찾을 수 없습니다.",
+      },
+      en: {
+        title: "Page not found | Campus Talk",
+        description: "This page was not found on the Campus Talk site.",
+      },
+    },
+  };
+
   function $(id) { return document.getElementById(id); }
 
   function applyConfig() {
@@ -243,7 +366,7 @@
         el.innerHTML = "";
         const a = document.createElement("a");
         a.href = "mailto:" + email;
-        a.textContent = email;
+        a.textContent = " " + email;
         el.appendChild(a);
       }
     });
@@ -255,12 +378,63 @@
     });
   }
 
+  function queryLang() {
+    try {
+      const value = new URLSearchParams(window.location.search).get("lang");
+      if (value === "en" || value === "ko") return value;
+    } catch { /* ignore */ }
+    return "";
+  }
+
   function currentLang() {
+    const fromQuery = queryLang();
+    if (fromQuery) return fromQuery;
     try {
       const stored = localStorage.getItem("campus-talk-lang");
       if (stored === "en" || stored === "ko") return stored;
     } catch { /* ignore */ }
     return document.documentElement.dataset.defaultLang === "en" ? "en" : "ko";
+  }
+
+  function setMeta(selector, attr, value) {
+    const el = document.querySelector(selector);
+    if (el && value) el.setAttribute(attr, value);
+  }
+
+  function applyPageMeta(lang) {
+    const page = document.body.dataset.page;
+    const meta = page && PAGE_META[page] && PAGE_META[page][lang];
+    if (!meta) return;
+    document.title = meta.title;
+    setMeta('meta[name="description"]', "content", meta.description);
+    setMeta('meta[property="og:title"]', "content", meta.title);
+    setMeta('meta[property="og:description"]', "content", meta.description);
+    setMeta('meta[name="twitter:title"]', "content", meta.title);
+    setMeta('meta[name="twitter:description"]', "content", meta.description);
+    setMeta('meta[property="og:locale"]', "content", lang === "en" ? "en_US" : "ko_KR");
+  }
+
+  function syncLangQuery(lang) {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", lang);
+      window.history.replaceState({}, "", url);
+    } catch { /* ignore */ }
+  }
+
+  function playVisibleDemos(lang) {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.querySelectorAll(".shot-demo video").forEach((video) => {
+      const wrap = video.closest("[data-lang]");
+      const visible = !wrap || wrap.getAttribute("data-lang") === lang;
+      if (!visible || reduceMotion) {
+        video.pause();
+        return;
+      }
+      if (video.dataset.inview === "1") {
+        video.play().catch(() => { /* autoplay may be blocked */ });
+      }
+    });
   }
 
   function applyLang(lang) {
@@ -280,19 +454,9 @@
     document.querySelectorAll("[data-lang]").forEach((el) => {
       el.hidden = el.getAttribute("data-lang") !== lang;
     });
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    document.querySelectorAll(".shot-demo video").forEach((video) => {
-      const wrap = video.closest("[data-lang]");
-      const visible = !wrap || wrap.getAttribute("data-lang") === lang;
-      if (visible && !reduceMotion) {
-        video.play().catch(() => { /* autoplay may be blocked */ });
-      } else {
-        video.pause();
-      }
-    });
-    const titleKey = document.body.dataset.titleKey;
-    if (titleKey && pack[titleKey]) document.title = pack[titleKey] + " · Campus Talk";
-    else document.title = "Campus Talk";
+    applyPageMeta(lang);
+    playVisibleDemos(lang);
+    syncLangQuery(lang);
     try { localStorage.setItem("campus-talk-lang", lang); } catch { /* ignore */ }
   }
 
@@ -306,10 +470,30 @@
     });
   }
 
+  function initDemoVideos() {
+    const videos = document.querySelectorAll(".shot-demo video");
+    if (!videos.length) return;
+    if (!("IntersectionObserver" in window)) {
+      videos.forEach((video) => { video.dataset.inview = "1"; });
+      playVisibleDemos(currentLang());
+      return;
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+        video.dataset.inview = entry.isIntersecting ? "1" : "0";
+        if (!entry.isIntersecting) video.pause();
+      });
+      playVisibleDemos(document.documentElement.lang === "en" ? "en" : "ko");
+    }, { rootMargin: "80px 0px", threshold: 0.2 });
+    videos.forEach((video) => observer.observe(video));
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     applyConfig();
     applyLang(currentLang());
     initMenu();
+    initDemoVideos();
     $("lang-ko") && $("lang-ko").addEventListener("click", () => applyLang("ko"));
     $("lang-en") && $("lang-en").addEventListener("click", () => applyLang("en"));
   });
