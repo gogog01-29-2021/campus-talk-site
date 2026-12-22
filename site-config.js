@@ -16,8 +16,8 @@ window.CAMPUS_TALK_CONFIG = {
   KAKAO_CHAT_URL: "https://pf.kakao.com/_AsxivX/chat",
   KAKAO_HOME_URL: "https://pf.kakao.com/_AsxivX",
   DISCORD_INVITE_URL: "https://discord.gg/F5wZcqBd22",
-  SITE_CANONICAL_ORIGIN: "https://zavis.chat",
-  SITE_BASE_PATH: "/campus-talk-site/",
+  SITE_CANONICAL_ORIGIN: "https://campustalk.zavis.chat",
+  SITE_BASE_PATH: "/",
   /* Optional public contact email. Leave empty to keep the KakaoTalk/GitHub
      contact line. Do not invent an address. */
   CONTACT_EMAIL: "",
