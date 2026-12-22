@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zavis.chat/campus-talk-site/sitemap.xml
+Sitemap: https://campustalk.zavis.chat/sitemap.xml

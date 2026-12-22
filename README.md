@@ -2,7 +2,7 @@
 
 서울과학기술대학교 학생을 위한 캠퍼스톡(Campus Talk) 공개 소개 사이트입니다. 대학 공식 앱이 아닙니다.
 
-라이브 주소: https://zavis.chat/campus-talk-site/
+라이브 주소: https://campustalk.zavis.chat/
 
 이 저장소는 정적 HTML만 담고 있습니다. GitHub Pages(무료)의 `main` 브랜치 루트에서 호스팅합니다.
 
@@ -43,7 +43,7 @@
 
 - `site-config.js`의 `CONTACT_EMAIL`은 선택입니다. 공개 이메일이 생기면 넣으세요. 비어 있으면 푸터는 카카오톡 채널과 GitHub 안내만 보여 줍니다. 가짜 이메일을 넣지 마세요.
 - 검색엔진 소유 확인: 각 HTML `<head>`에 Google Search Console용 `google-site-verification`과 네이버 서치어드바이저용 `naver-site-verification` 메타 태그가 **주석으로** 들어 있습니다. 콘솔에서 받은 `content` 값을 붙여 넣고 주석을 해제하세요. 값은 비워 두었고, 에이전트가 임의로 채우지 않습니다.
-- 이 사이트는 `https://zavis.chat/campus-talk-site/` 아래에 있습니다. 검색엔진은 보통 도메인 루트의 `https://zavis.chat/robots.txt`와 `https://zavis.chat/sitemap.xml`을 봅니다. 루트 사이트맵에 `https://zavis.chat/campus-talk-site/sitemap.xml`을 추가하는 일은 블로그 저장소 관리자가 해야 합니다. 이 저장소에서는 프로젝트 경로의 `robots.txt`와 `sitemap.xml`만 제공합니다.
+- 이 사이트는 전용 도메인 `https://campustalk.zavis.chat/` 에서 제공됩니다. 검색엔진은 도메인 루트의 `https://campustalk.zavis.chat/robots.txt`와 `https://campustalk.zavis.chat/sitemap.xml`을 봅니다.
 - 개인정보처리방침과 이용약관은 현재 앱이 실제로 다루는 항목을 기준으로 한 **초안**입니다. **법률 전문가의 검토를 권합니다.**
 
 ## 로컬에서 보기
